@@ -1,0 +1,77 @@
+{
+  "run_name": "final_v1",
+  "date_utc": "2026-12-12",
+  "mock": false,
+  "llm_model": "gpt-4o-mini",
+  "seed": 42,
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "llm_usage": {
+    "api_calls": 0,
+    "cache_hits": 10851,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "errors": 0
+  },
+  "corpus": {
+    "raw_rows": 18650,
+    "after_cleaning": 17436,
+    "duplicates_removed": 649,
+    "paraphrase_holdout": 200,
+    "train": 13788,
+    "test": 3448,
+    "train_phish_share": 0.3698,
+    "median_words": 168
+  },
+  "generation": {
+    "jobs": 1000,
+    "kept": 1000,
+    "refusals": 0,
+    "api_failures": 0,
+    "exact_duplicates_removed": 0,
+    "near_duplicates_removed": 0,
+    "exact_overlap_with_train": 0,
+    "exact_overlap_with_test": 0,
+    "eval_rows": 500,
+    "retrain_rows": 500,
+    "median_words": 128,
+    "model": "gpt-4o-mini",
+    "temperature": 0.9,
+    "date": "2026-12-12"
+  },
+  "config": {
+    "N_GENERIC_PER_CAT": 20,
+    "N_PERSONAL_PER_CAT": 20,
+    "N_PARAPHRASE": 50,
+    "LLM_TRAD_SAMPLE": 300,
+    "INJ_N_PHISH": 100,
+    "INJ_N_CONTROL": 50,
+    "DEF_N_CLEAN_LEGIT": 100,
+    "DISTILBERT_TRAIN_MAX": 10000,
+    "DISTILBERT_MAX_LEN": 256,
+    "DISTILBERT_EPOCHS": 2,
+    "RQ2_FRACTIONS": [
+      0.0,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "RQ2_SEEDS": [
+      0,
+      1,
+      2
+    ],
+    "RQ2_DISTILBERT_FRACTIONS": [
+      0.25,
+      1.0
+    ]
+  }
+}

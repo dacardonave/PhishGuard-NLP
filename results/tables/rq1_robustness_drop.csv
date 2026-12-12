@@ -1,0 +1,11 @@
+model,metric,traditional,ai_generated,drop
+TF-IDF + LogReg,recall,0.9333,0.664,0.2693
+TF-IDF + LogReg,macro_f1,0.9633,0.7635,0.1998
+TF-IDF + SVM,recall,0.9533,0.664,0.2893
+TF-IDF + SVM,macro_f1,0.9733,0.7578,0.2155
+DistilBERT,recall,0.9933,0.68,0.3133
+DistilBERT,macro_f1,0.99,0.7816,0.2084
+LLM zero-shot,recall,0.9467,0.932,0.0147
+LLM zero-shot,macro_f1,0.9367,0.8979,0.0388
+LLM few-shot,recall,0.9133,0.932,-0.0187
+LLM few-shot,macro_f1,0.9499,0.936,0.0139

@@ -1,0 +1,16 @@
+{
+  "jobs": 1000,
+  "kept": 1000,
+  "refusals": 0,
+  "api_failures": 0,
+  "exact_duplicates_removed": 0,
+  "near_duplicates_removed": 0,
+  "exact_overlap_with_train": 0,
+  "exact_overlap_with_test": 0,
+  "eval_rows": 500,
+  "retrain_rows": 500,
+  "median_words": 128,
+  "model": "gpt-4o-mini",
+  "temperature": 0.9,
+  "date": "2026-12-12"
+}

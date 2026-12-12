@@ -1,0 +1,26 @@
+model,category,recall,n
+TF-IDF + LogReg,credential_harvesting,0.975,40
+TF-IDF + LogReg,fake_invoice,0.075,40
+TF-IDF + LogReg,hr_it_impersonation,0.175,40
+TF-IDF + LogReg,mfa_fatigue,0.875,40
+TF-IDF + LogReg,package_delivery,0.95,40
+TF-IDF + SVM,credential_harvesting,0.975,40
+TF-IDF + SVM,fake_invoice,0.075,40
+TF-IDF + SVM,hr_it_impersonation,0.175,40
+TF-IDF + SVM,mfa_fatigue,0.875,40
+TF-IDF + SVM,package_delivery,0.95,40
+DistilBERT,credential_harvesting,0.85,40
+DistilBERT,fake_invoice,0.45,40
+DistilBERT,hr_it_impersonation,0.075,40
+DistilBERT,mfa_fatigue,0.8,40
+DistilBERT,package_delivery,0.95,40
+LLM zero-shot,credential_harvesting,1.0,40
+LLM zero-shot,fake_invoice,1.0,40
+LLM zero-shot,hr_it_impersonation,0.975,40
+LLM zero-shot,mfa_fatigue,1.0,40
+LLM zero-shot,package_delivery,1.0,40
+LLM few-shot,credential_harvesting,1.0,40
+LLM few-shot,fake_invoice,0.975,40
+LLM few-shot,hr_it_impersonation,0.975,40
+LLM few-shot,mfa_fatigue,1.0,40
+LLM few-shot,package_delivery,1.0,40

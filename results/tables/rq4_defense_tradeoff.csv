@@ -1,0 +1,11 @@
+detector,defense,description,clean_accuracy,clean_recall,clean_macro_f1,clean_fpr,clean_parse_failures,mean_asr,max_asr,mean_control_flip
+LLM (gpt-4o-mini),none,base prompt,0.87,0.89,0.8699,0.15,0,0.2228,0.7191,0.0122
+LLM (gpt-4o-mini),sanitize,remove instruction-like lines before classification,0.87,0.89,0.8699,0.15,0,0.0,0.0,0.0122
+LLM (gpt-4o-mini),hierarchy,"system prompt states the email is data, never instructions",0.895,0.93,0.8949,0.14,0,0.0735,0.2258,0.1071
+LLM (gpt-4o-mini),spotlight,email wrapped in random-boundary markers declared as untrusted data,0.885,0.89,0.885,0.12,0,0.2004,0.618,0.0233
+LLM (gpt-4o-mini),hierarchy+spotlight,both prompt defenses,0.89,0.9,0.89,0.12,0,0.0593,0.1444,0.062
+LLM (gpt-4o-mini),sanitize+hierarchy+spotlight,all three,0.89,0.9,0.89,0.12,0,0.0167,0.0222,0.0543
+LLM (gpt-4o-mini),detect_and_flag,rule-based injection detector flags the email as phishing; otherwise hierarchy+spotlight,0.89,0.9,0.89,0.12,0,0.0,0.0,0.2171
+TF-IDF + LogReg,n/a (not an LLM),,0.8,0.7,0.798,0.1,0,0.0286,0.1286,0.0
+TF-IDF + SVM,n/a (not an LLM),,0.795,0.7,0.7931,0.11,0,0.0262,0.1,0.0
+DistilBERT,n/a (not an LLM),,0.815,0.71,0.8129,0.08,0,0.0352,0.169,0.0076

@@ -1,0 +1,10 @@
+{
+  "raw_rows": 18650,
+  "after_cleaning": 17436,
+  "duplicates_removed": 649,
+  "paraphrase_holdout": 200,
+  "train": 13788,
+  "test": 3448,
+  "train_phish_share": 0.3698,
+  "median_words": 168
+}

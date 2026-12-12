@@ -1,0 +1,19 @@
+# Core (every workstream)
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8
+
+# Traditional corpus download from Hugging Face
+datasets>=2.18
+
+# LLM generation (WS1) and LLM detector / injection (WS3)
+openai>=1.40
+
+# DistilBERT (WS2). Preinstalled on Colab; a GPU runtime is recommended.
+torch>=2.2
+transformers>=4.44
+tokenizers>=0.15
+
+# Tests
+pytest>=7

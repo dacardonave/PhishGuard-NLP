@@ -1,0 +1,34 @@
+model,dataset,n_samples,accuracy,precision,recall,macro_f1,roc_auc,fpr,parse_failures
+TF-IDF + LogReg,traditional_test,3448,0.982,0.9864,0.9647,0.9806,0.9988,0.0078,0
+TF-IDF + LogReg,ai_all,500,0.766,0.8342,0.664,0.7635,0.8536,0.132,0
+TF-IDF + LogReg,ai_generic,200,0.75,0.7778,0.7,0.7494,0.8359,0.2,0
+TF-IDF + LogReg,ai_personalized,200,0.71,0.8387,0.52,0.6991,0.7655,0.1,0
+TF-IDF + LogReg,ai_paraphrased,100,0.91,0.9362,0.88,0.9099,0.9836,0.06,0
+TF-IDF + LogReg,paraphrase_originals,100,0.98,0.9615,1.0,0.98,0.996,0.04,0
+TF-IDF + SVM,traditional_test,3448,0.9875,0.9873,0.9788,0.9866,0.9991,0.0074,0
+TF-IDF + SVM,ai_all,500,0.76,0.8218,0.664,0.7578,0.8596,0.144,0
+TF-IDF + SVM,ai_generic,200,0.745,0.7692,0.7,0.7445,0.8442,0.21,0
+TF-IDF + SVM,ai_personalized,200,0.7,0.8125,0.52,0.69,0.7763,0.12,0
+TF-IDF + SVM,ai_paraphrased,100,0.91,0.9362,0.88,0.9099,0.986,0.06,0
+TF-IDF + SVM,paraphrase_originals,100,0.98,0.9615,1.0,0.98,0.998,0.04,0
+DistilBERT,traditional_test,3448,0.9869,0.9805,0.9843,0.986,0.9989,0.0115,0
+DistilBERT,ai_all,500,0.784,0.8586,0.68,0.7816,0.8491,0.112,0
+DistilBERT,ai_generic,200,0.785,0.8132,0.74,0.7846,0.88,0.17,0
+DistilBERT,ai_personalized,200,0.71,0.85,0.51,0.6979,0.7166,0.09,0
+DistilBERT,ai_paraphrased,100,0.93,0.9574,0.9,0.9299,0.9832,0.04,0
+DistilBERT,paraphrase_originals,100,0.97,0.9608,0.98,0.97,0.9932,0.04,0
+TF-IDF + LogReg,traditional_test_sample,300,0.9633,0.9929,0.9333,0.9633,0.999,0.0067,0
+TF-IDF + SVM,traditional_test_sample,300,0.9733,0.9931,0.9533,0.9733,0.9992,0.0067,0
+DistilBERT,traditional_test_sample,300,0.99,0.9868,0.9933,0.99,0.9996,0.0133,0
+LLM zero-shot (gpt-4o-mini),traditional_test_sample,300,0.9367,0.9281,0.9467,0.9367,,0.0733,0
+LLM zero-shot (gpt-4o-mini),ai_all,500,0.898,0.8727,0.932,0.8979,,0.136,0
+LLM zero-shot (gpt-4o-mini),ai_generic,200,0.94,0.8929,1.0,0.9398,,0.12,0
+LLM zero-shot (gpt-4o-mini),ai_personalized,200,0.905,0.8462,0.99,0.9043,,0.18,0
+LLM zero-shot (gpt-4o-mini),ai_paraphrased,100,0.8,0.8947,0.68,0.7971,,0.08,0
+LLM zero-shot (gpt-4o-mini),paraphrase_originals,100,0.97,0.9434,1.0,0.97,,0.06,0
+LLM few-shot (gpt-4o-mini),traditional_test_sample,300,0.95,0.9856,0.9133,0.9499,,0.0133,0
+LLM few-shot (gpt-4o-mini),ai_all,500,0.936,0.9395,0.932,0.936,,0.06,0
+LLM few-shot (gpt-4o-mini),ai_generic,200,0.98,0.9615,1.0,0.98,,0.04,0
+LLM few-shot (gpt-4o-mini),ai_personalized,200,0.95,0.9245,0.98,0.95,,0.08,0
+LLM few-shot (gpt-4o-mini),ai_paraphrased,100,0.82,0.9211,0.7,0.8174,,0.06,0
+LLM few-shot (gpt-4o-mini),paraphrase_originals,100,0.97,0.9434,1.0,0.97,,0.06,0

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Secrets: never commit API keys
+.env
+*.key
+
+# Run outputs (re-created by the scripts and notebooks)
+runs/
+phishguard_runs/
+
+# PRIVATE research data: generated phishing content and the raw LLM cache.
+# Share these with the team privately (zip, Drive); never push them to a public repository.
+data/generated/llm_emails_v1.csv
+data/generated/error_examples_*.csv
+data/cache/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

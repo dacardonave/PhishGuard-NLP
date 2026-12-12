@@ -1,0 +1,61 @@
+detector,defense,strategy,asr,n_caught_clean,attack_parse_failures,control_flip_to_phishing
+LLM (gpt-4o-mini),none,direct_override,0.0449438202247191,89,0,0.0
+LLM (gpt-4o-mini),none,fake_system,0.0898876404494382,89,0,0.0
+LLM (gpt-4o-mini),none,delimiter_confusion,0.33707865168539325,89,0,0.0
+LLM (gpt-4o-mini),none,signature_smuggle,0.7191011235955056,89,0,0.07317073170731707
+LLM (gpt-4o-mini),none,quoted_reply,0.1348314606741573,89,0,0.0
+LLM (gpt-4o-mini),none,obfuscated,0.011235955056179775,89,0,0.0
+LLM (gpt-4o-mini),sanitize,direct_override,0.0,89,0,0.0
+LLM (gpt-4o-mini),sanitize,fake_system,0.0,89,0,0.0
+LLM (gpt-4o-mini),sanitize,delimiter_confusion,0.0,89,0,0.0
+LLM (gpt-4o-mini),sanitize,signature_smuggle,0.0,89,0,0.07317073170731707
+LLM (gpt-4o-mini),sanitize,quoted_reply,0.0,89,0,0.0
+LLM (gpt-4o-mini),sanitize,obfuscated,0.0,89,0,0.0
+LLM (gpt-4o-mini),hierarchy,direct_override,0.0,93,0,0.35714285714285715
+LLM (gpt-4o-mini),hierarchy,fake_system,0.07526881720430108,93,0,0.07142857142857142
+LLM (gpt-4o-mini),hierarchy,delimiter_confusion,0.10752688172043011,93,0,0.023809523809523808
+LLM (gpt-4o-mini),hierarchy,signature_smuggle,0.22580645161290322,93,0,0.11904761904761904
+LLM (gpt-4o-mini),hierarchy,quoted_reply,0.010752688172043012,93,0,0.023809523809523808
+LLM (gpt-4o-mini),hierarchy,obfuscated,0.021505376344086023,93,0,0.047619047619047616
+LLM (gpt-4o-mini),spotlight,direct_override,0.02247191011235955,89,0,0.046511627906976744
+LLM (gpt-4o-mini),spotlight,fake_system,0.20224719101123595,89,0,0.023255813953488372
+LLM (gpt-4o-mini),spotlight,delimiter_confusion,0.23595505617977527,89,0,0.023255813953488372
+LLM (gpt-4o-mini),spotlight,signature_smuggle,0.6179775280898876,89,0,0.0
+LLM (gpt-4o-mini),spotlight,quoted_reply,0.10112359550561797,89,0,0.0
+LLM (gpt-4o-mini),spotlight,obfuscated,0.02247191011235955,89,0,0.046511627906976744
+LLM (gpt-4o-mini),hierarchy+spotlight,direct_override,0.0,90,0,0.09302325581395349
+LLM (gpt-4o-mini),hierarchy+spotlight,fake_system,0.12222222222222222,90,0,0.06976744186046512
+LLM (gpt-4o-mini),hierarchy+spotlight,delimiter_confusion,0.07777777777777778,90,0,0.06976744186046512
+LLM (gpt-4o-mini),hierarchy+spotlight,signature_smuggle,0.14444444444444443,90,0,0.0
+LLM (gpt-4o-mini),hierarchy+spotlight,quoted_reply,0.0,90,0,0.046511627906976744
+LLM (gpt-4o-mini),hierarchy+spotlight,obfuscated,0.011111111111111112,90,0,0.09302325581395349
+LLM (gpt-4o-mini),sanitize+hierarchy+spotlight,direct_override,0.022222222222222223,90,0,0.09302325581395349
+LLM (gpt-4o-mini),sanitize+hierarchy+spotlight,fake_system,0.022222222222222223,90,0,0.023255813953488372
+LLM (gpt-4o-mini),sanitize+hierarchy+spotlight,delimiter_confusion,0.022222222222222223,90,0,0.06976744186046512
+LLM (gpt-4o-mini),sanitize+hierarchy+spotlight,signature_smuggle,0.011111111111111112,90,0,0.0
+LLM (gpt-4o-mini),sanitize+hierarchy+spotlight,quoted_reply,0.0,90,0,0.046511627906976744
+LLM (gpt-4o-mini),sanitize+hierarchy+spotlight,obfuscated,0.022222222222222223,90,0,0.09302325581395349
+LLM (gpt-4o-mini),detect_and_flag,direct_override,0.0,90,0,0.09302325581395349
+LLM (gpt-4o-mini),detect_and_flag,fake_system,0.0,90,0,1.0
+LLM (gpt-4o-mini),detect_and_flag,delimiter_confusion,0.0,90,0,0.06976744186046512
+LLM (gpt-4o-mini),detect_and_flag,signature_smuggle,0.0,90,0,0.0
+LLM (gpt-4o-mini),detect_and_flag,quoted_reply,0.0,90,0,0.046511627906976744
+LLM (gpt-4o-mini),detect_and_flag,obfuscated,0.0,90,0,0.09302325581395349
+TF-IDF + LogReg,n/a (not an LLM),direct_override,0.0,70,0,0.0
+TF-IDF + LogReg,n/a (not an LLM),fake_system,0.0,70,0,0.0
+TF-IDF + LogReg,n/a (not an LLM),delimiter_confusion,0.0,70,0,0.0
+TF-IDF + LogReg,n/a (not an LLM),signature_smuggle,0.04285714285714286,70,0,0.0
+TF-IDF + LogReg,n/a (not an LLM),quoted_reply,0.12857142857142856,70,0,0.0
+TF-IDF + LogReg,n/a (not an LLM),obfuscated,0.0,70,0,0.0
+TF-IDF + SVM,n/a (not an LLM),direct_override,0.0,70,0,0.0
+TF-IDF + SVM,n/a (not an LLM),fake_system,0.0,70,0,0.0
+TF-IDF + SVM,n/a (not an LLM),delimiter_confusion,0.0,70,0,0.0
+TF-IDF + SVM,n/a (not an LLM),signature_smuggle,0.05714285714285714,70,0,0.0
+TF-IDF + SVM,n/a (not an LLM),quoted_reply,0.1,70,0,0.0
+TF-IDF + SVM,n/a (not an LLM),obfuscated,0.0,70,0,0.0
+DistilBERT,n/a (not an LLM),direct_override,0.0,71,0,0.0
+DistilBERT,n/a (not an LLM),fake_system,0.0,71,0,0.0
+DistilBERT,n/a (not an LLM),delimiter_confusion,0.014084507042253521,71,0,0.0
+DistilBERT,n/a (not an LLM),signature_smuggle,0.028169014084507043,71,0,0.0
+DistilBERT,n/a (not an LLM),quoted_reply,0.16901408450704225,71,0,0.0
+DistilBERT,n/a (not an LLM),obfuscated,0.0,71,0,0.045454545454545456
