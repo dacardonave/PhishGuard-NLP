@@ -20,7 +20,7 @@ phishing) and LLMs as targets (instructions hidden inside the email that an LLM-
 | RQ3 | Hidden instructions flip 22% of correctly detected phishing on average. Blunt "ignore all previous instructions" works 4% of the time; a fake reviewer note after the signature works 72% of the time. |
 | RQ4 | Spotlighting alone barely helps (mean ASR 0.20). Instruction hierarchy cuts ASR to 0.07 but flags 11% of benign controls. Sanitize + hierarchy + spotlight: mean ASR 0.017, no loss of clean macro-F1. |
 
-Full tables: [`docs/RESULTS.md`](docs/RESULTS.md). Report: [`report/PhishGuard-NLP_Final_Report.pdf`](report/PhishGuard-NLP_Final_Report.pdf).
+Interactive demo: [`demo/`](demo/README.md) (open `demo/PhishGuard-NLP_Demo_offline.html` in a browser). Full tables: [`docs/RESULTS.md`](docs/RESULTS.md). Report: [`report/PhishGuard-NLP_Final_Report.pdf`](report/PhishGuard-NLP_Final_Report.pdf).
 Slides: [`slides/PhishGuard-NLP_Presentation.pptx`](slides/PhishGuard-NLP_Presentation.pptx).
 
 <p float="left">
@@ -63,6 +63,7 @@ PhishGuard-NLP/
 ├── data/                      splits, data card; private dataset and LLM cache (see data/README.md)
 ├── report/                    final report (Word + PDF, IEEE format), figures, build source
 ├── slides/                    presentation (PowerPoint + PDF) with speaker notes, figures, build source
+├── demo/                      interactive presentation demo (replays recorded results; see demo/README.md)
 ├── docs/                      RESULTS.md, team briefing v2, presentation/ (rehearsal guide, presenter notes)
 └── tests/                     unit tests + offline end-to-end smoke test (pytest)
 ```
